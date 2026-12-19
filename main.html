@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invitation · Einladung</title>
+<meta name="search" content="Bilingual English and German event invitation card with an RSVP form. Guests confirm attendance, number of people, children by age group and food allergies. Looks like an elegant wedding or party invitation.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="lang"><button id="bEN" class="on">English</button><button id="bDE">Deutsch</button></div>
+
+  <section class="card">
+    <div class="eyebrow" data-k="eyebrow"></div>
+    <h1>Rakshya &amp; Paul</h1>
+    <div class="orn">✦ ✦ ✦</div>
+    <p class="msg" data-k="msg"></p>
+    <div class="det">
+      <div><small data-k="date"></small><b data-k="dateV"></b></div>
+      <div><small data-k="time"></small><b>16:00</b></div>
+      <div style="grid-column:1/-1"><small data-k="place"></small><b>Villa Rosengarten, Musterstraße 12, 10115 Berlin</b></div>
+    </div>
+  </section>
+
+  <section class="rsvp">
+    <h2 data-k="rTitle"></h2>
+    <p class="sub" data-k="rSub"></p>
+    <div id="formArea">
+      <label class="q" for="name" data-k="qName"></label>
+      <input type="text" id="name" maxlength="80" style="margin-bottom:20px">
+
+      <fieldset>
+        <legend data-k="q1"></legend>
+        <div class="opts">
+          <label><input type="radio" name="att" value="yes"><span data-k="yes"></span></label>
+          <label><input type="radio" name="att" value="no"><span data-k="no"></span></label>
+        </div>
+        <div class="sub-q hidden" id="cnt">
+          <label class="q" for="n" data-k="q1b"></label>
+          <input type="number" id="n" min="1" max="20" value="1" style="max-width:120px">
+        </div>
+      </fieldset>
+
+      <div id="more" class="hidden">
+        <fieldset>
+          <legend data-k="q2"></legend>
+          <div class="opts">
+            <label><input type="radio" name="kid" value="yes"><span data-k="yes"></span></label>
+            <label><input type="radio" name="kid" value="no"><span data-k="no"></span></label>
+          </div>
+          <div class="sub-q hidden" id="ages">
+            <label class="q" data-k="q2b"></label>
+            <div class="opts">
+              <label><input type="checkbox" name="age" value="infant"><span data-k="infant"></span></label>
+              <label><input type="checkbox" name="age" value="toddler"><span data-k="toddler"></span></label>
+              <label><input type="checkbox" name="age" value="5-12"><span data-k="child"></span></label>
+              <label><input type="checkbox" name="age" value="teenager"><span data-k="teen"></span></label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend data-k="q3"></legend>
+          <div class="opts">
+            <label><input type="radio" name="all" value="yes"><span data-k="yes"></span></label>
+            <label><input type="radio" name="all" value="no"><span data-k="no"></span></label>
+          </div>
+          <div class="sub-q hidden" id="allT">
+            <label class="q" for="allx" data-k="q3b"></label>
+            <textarea id="allx" rows="2" maxlength="300"></textarea>
+          </div>
+        </fieldset>
+      </div>
+
+      <button class="go" id="send" data-k="send"></button>
+      <div class="note" id="note"></div>
+    </div>
+  </section>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
